@@ -1,0 +1,16 @@
+.escala{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:22px;align-items:start}
+.mes{font-size:1.5rem}.mes::first-letter{text-transform:uppercase}#filtro{width:auto;min-height:34px;padding:4px 8px}
+.grade{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}.sem{font-size:.85rem;font-weight:600;color:var(--suave);text-align:center}
+.dia{min-height:104px;border:1px solid var(--linha);border-radius:8px;background:#fff;padding:6px;display:flex;flex-direction:column;gap:3px;text-align:left;cursor:pointer;overflow:hidden}
+.dia:hover{border-color:var(--principal)}.dia[aria-pressed=true]{outline:3px solid var(--principal);outline-offset:-1px}
+.dia.hoje b{background:var(--principal);color:var(--sobre-principal);border-radius:6px;padding:0 7px;align-self:flex-start}
+.dia em{font-style:normal;font-size:.75rem;font-weight:700;color:var(--principal)}.dia small{font-size:.78rem}
+.ficha{font-size:.8rem;border-radius:5px;padding:1px 6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--destaque);color:var(--sobre-destaque)}
+.ficha.ausente{background:#fbe3e0;color:#8c251b;text-decoration:line-through}.ficha.cheia{background:#e8e9ec;color:#3d444d}
+.conta{display:none}.legenda{display:flex;gap:8px;margin-top:14px}
+.detalhe{display:grid;gap:14px}.detalhe h2::first-letter{text-transform:uppercase}
+.detalhe article{display:grid;gap:8px;padding-bottom:14px;border-bottom:1px solid var(--linha)}.detalhe article span{display:block;color:var(--suave);font-size:.93rem}.detalhe .ausente strong{text-decoration:line-through}
+fieldset{border:1px solid var(--linha);border-radius:10px;padding:14px;display:grid;gap:12px;min-width:0}legend{font-weight:700}
+.dias{display:flex;flex-wrap:wrap;gap:6px 14px}.dias label{display:flex;align-items:center;gap:5px}
+@media(max-width:860px){.escala{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.quadro{padding:14px}.dia{min-height:58px}.dia .ficha,.dia small,.dia em{display:none}.conta{display:block;font-style:normal;font-size:.8rem;color:var(--suave)}}
